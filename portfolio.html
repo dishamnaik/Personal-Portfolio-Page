@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio</title>
+
+  
+  <style>
+
+    
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+
+    
+    .site-header {
+      background: #4a4a8d;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .header-inner {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    #theme-toggle {
+      padding: 8px 15px;
+      border: none;
+      background: white;
+      color: #4a4a8d;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    
+    .container {
+      width: 90%;
+      margin: auto;
+    }
+
+    
+    .card {
+      background: white;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+   
+    .skills-list li {
+      margin-bottom: 5px;
+    }
+
+    
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .project {
+      background: #eee;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    
+    .dark-mode {
+      background: #1a1a1a;
+      color: white;
+    }
+
+    .dark-mode .card {
+      background: #2b2b2b;
+    }
+
+    .dark-mode .project {
+      background: #3a3a3a;
+    }
+
+    .dark-mode #theme-toggle {
+      background: black;
+      color: white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">DISHA M</h1>
+
+      <div class="actions">
+        <button id="theme-toggle" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>Hi — I'm <strong>DISHA M</strong>. I'm learning APP development and building small projects.  
+        I also practice HTML, CSS, and JavaScript and love making simple interactive web pages.</p>
+    </section>
+
+    
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS </li>
+        <li>JavaScript</li>
+        <li>Dart</li>
+      </ul>
+    </section>
+
+    
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+        <article class="project">
+          <h3>Portfolio Page</h3>
+          <p>A simple one-page portfolio built with HTML, CSS and JS.</p>
+        </article>
+
+        <article class="project">
+          <h3>Salon App</h3>
+          <p>A simple salon slot booking app.</p>
+        </article>
+
+        <article class="project">
+          <h3>Interactive Transaction Dashboard</h3>
+          <p>Developed a financial dashboard visualizing transactions through charts, graphs, and tables.</p>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+
+      <p><strong>Name:</strong> DISHA M</p>
+      <p><strong>Email:</strong> disha.mnaik23@gmail.com</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/disham18/" target="_blank">Click Here</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/dishamnaik" target="_blank">Click Here</a></p>
+
+    </section>
+
+  </main>
+
+  
+  <script>
+    const btn = document.getElementById("theme-toggle");
+
+    btn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+
+      if (document.body.classList.contains("dark-mode")) {
+        btn.textContent = "Light";
+      } else {
+        btn.textContent = "Dark";
+      }
+    });
+  </script>
+
+</body>
+
+</html>
